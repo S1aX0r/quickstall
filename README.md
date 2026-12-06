@@ -22,7 +22,7 @@ A Bash script for updating a Kali Linux system and installing a selected Kali me
 ## Installation and use
 
 ```bash
-git clone https://github.com/S1aX0r/quickstall
+git clone https://github.com/S1aX0r/quickstall.git
 cd quickstall
 chmod +x quickstall.sh
 ./quickstall.sh
