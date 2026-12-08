@@ -70,16 +70,16 @@ check_headless_storage_size(){
     echo
     
     if [ $choice == "everything" ]; then
-        check_everything_storage_site
+        check_everything_storage_size
         echo "$rootpw" | sudo -S apt install kali-linux-everything -y;
     elif [ $choice == "large" ]; then
-        check_large_storage_site
+        check_large_storage_size
         echo "$rootpw" | sudo -S apt install kali-linux-large -y;
     elif [ $choice == "default" ]; then
-        check_default_storage_site
+        check_default_storage_size
         echo "$rootpw" | sudo -S apt install kali-linux-default -y;
     elif [ $choice == "headless" ]; then
-        check_headless_storage_site
+        check_headless_storage_size
         echo "$rootpw" | sudo -S apt install kali-linux-headless -y;
     else
         echo "Exiting program"
