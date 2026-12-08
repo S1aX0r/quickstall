@@ -38,24 +38,28 @@ required_headless_bytes=20000000000
 check_everything_storage_size(){
     if (( storage_size < required_everythig_bytes )); then
         echo "Not enough storage!"
+        exit 1
     fi
 }
 
 check_large_storage_size(){
     if (( storage_size < required_bytes )); then
         echo "Not enough storage!"
+        exit 1
     fi
 }
 
 check_default_storage_size(){
     if (( storage_size < required_default_bytes )); then
         echo "Not enough storage!"
+        exit 1
     fi
 }
 
 check_headless_storage_size(){
     if (( storage_size < required_headless_bytes )); then
         echo "Not enough storage!"
+        exit 1
     fi
 }
     metapackages=(default,
